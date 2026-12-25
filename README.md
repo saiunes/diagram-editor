@@ -4,7 +4,7 @@
 
 Map a decision, a database schema or a sequence of messages in the browser. Start with connected shapes, import structured data or turn a short Mermaid definition into an editable flowchart.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Diagram Editor for free in your browser.
 
 ![Creator publishing workflow showing connected flowchart nodes organized into swimlanes](https://github.com/user-attachments/assets/b2929e87-5778-4850-a5fa-e3cb042788ba)
 
