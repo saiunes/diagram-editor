@@ -6,6 +6,10 @@ Map a decision, a database schema or a sequence of messages in the browser. Star
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Creator publishing workflow showing connected flowchart nodes organized into swimlanes](https://github.com/user-attachments/assets/b2929e87-5778-4850-a5fa-e3cb042788ba)
+
+*Creator publishing workflow showing connected flowchart nodes organized into swimlanes.*
+
 ## Map a review process with Mermaid
 
 1. Copy the Mermaid source below into the editor’s Mermaid import. If GitHub shows the diagram, use its source view to copy the text.
@@ -20,7 +24,7 @@ flowchart LR
     D --> A
 ```
 
-## Tools and features
+## Online flowchart, Mermaid and UML tools
 
 | Task | What you can do |
 | --- | --- |
@@ -39,6 +43,20 @@ flowchart LR
 
 > [!TIP]
 > Use a question for each decision and label its outgoing arrows with the possible answers. That makes it easier to spot a missing branch.
+
+## What you can make
+
+Map a content approval process, draw an ER diagram around tables and keys, or use sequence diagrams to document the order of messages. Export SVG for technical docs and PDF for review.
+
+## Common questions
+
+### Can I edit a Mermaid flowchart visually?
+
+Import supported Mermaid syntax, drag the nodes into a clearer layout and edit the connectors. Save the editable diagram if you want to reopen it and keep the canvas changes.
+
+### Can I import a draw.io diagram?
+
+Yes, for common draw.io shapes, pages and connections. Review the result and keep the source XML when the diagram uses advanced stencils or styles.
 
 ---
 
